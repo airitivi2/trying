@@ -173,8 +173,20 @@ http://z79ip.afcon.fan/live/shref-elbeshbehy2/qkWR9OAEYo/368418.m3u8
 #EXTINF:-1 group-title="Liga Inggris EPL" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bein-sports-9-qa.png",Bein Sports Afcon 9
 http://z79ip.afcon.fan/live/shref-elbeshbehy2/qkWR9OAEYo/368417.m3u8
 
-#EXTINF:-1 group-title="Liga Inggris EPL" tvg-logo="https://www.lyngsat.com/logo/tv/aa/astro-premier-league-2-my.png",ASTRO PREMIER LEAGUE 2 (cloud)
+#EXTINF:-1 group-title="Liga Inggris EPL" tvg-logo="https://www.lyngsat.com/logo/tv/aa/astro-premier-league-2-my.png",Astro Premier League 2
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceSn=84F4AB37DF6E6&deviceMac=00:1A:79:07:07:43
+
+#EXTINF:-1 group-title="Liga Inggris EPL" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/101_a4004c6c910cbec6345fa2015981ebd7.png",Elta Sports 1 
+http://50.7.233.114:8278/eltasport1_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="Liga Inggris EPL" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/105_d2b9e073bcef1bdd395bfd9da7c0d44e.png",Elta Sports 2 
+http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="Liga Inggris EPL" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/110_b229b1679884f5fc34980fbbe48d7cc9.png",Elta Sports 3 
+http://50.7.233.114:8278/eltasport3_twn/playlist.m3u8
+
+#EXTINF:-1 group-title="Liga Inggris EPL" tvg-logo="https://piceltaott-elta.cdn.hinet.net/upload/channel/115_pic_20230908113540.png",Elta Sports 4
+http://50.7.233.114:8278/eltasports4_twn/playlist.m3u8
 
 
 
@@ -236,8 +248,14 @@ http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
 #KODIPROP:inputstream.adaptive.license_key=45bbd582f220f438f896450d8306a3f2:582c6ba7f64bbc0f2d91c6b0c265760c 
 #EXTHTTP:{"Origin":"https://portal.app.flow.com.ar","Referer":"https://portal.app.flow.com.ar/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"} 
-#EXTINF:-1 tvg--name"Brunei" tvg-logo="https://images.seeklogo.com/logo-png/68/1/d-sports-logo-png_seeklogo-684889.png" group-title="Liga Bola Dunia",D Sports
+#EXTINF:-1 tvg--name"Brunei" tvg-logo="https://images.seeklogo.com/logo-png/68/1/d-sports-logo-png_seeklogo-684889.png" group-title="Liga Bola Dunia",D Sports 1
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/hubonmgf5k/out/v1/10560d92577e4917973aa4624124ecd6/cenc-sd.mpd 
+
+#EXTINF:-1 tvg--name"Brunei" tvg-logo="https://images.seeklogo.com/logo-png/68/1/d-sports-logo-png_seeklogo-684889.png" group-title="Liga Bola Dunia",D Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=18044a84b7e6c1bbf852591797e53a2c:38b3b6f8810917d89636927bddb79294
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/hufm7lgnhx/out/v1/5045630288d44123ba85427b2c36f29f/cenc-sd.mpd
 
 #KODIPROP:inputstream.adaptive.manifest_type=mpd 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 

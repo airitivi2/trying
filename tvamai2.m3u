@@ -185,7 +185,7 @@ grp logo = https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsnzmOQXolLIUTa
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/24/1/bein-sport-1-logo-png_seeklogo-249530.png" group-title="Liga Bola Dunia:Balapan GP",Bein Sports 1
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/24/1/bein-sport-1-logo-png_seeklogo-249530.png" group-title="Liga Bola Dunia;Balapan GP",Bein Sports 1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd 
  
 #KODIPROP:inputstream.adaptive.manifest_type=mpd 
